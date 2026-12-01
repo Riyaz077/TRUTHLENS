@@ -1,4 +1,3 @@
-::: {align="center"}
 # TRUTHLENS
 
 ### AI-Powered Fake News Detection & News Intelligence
@@ -386,9 +385,4 @@ and misinformation analysis.
 
 **Designed and Developed by Mohamed Riyaz S.**
 
-------------------------------------------------------------------------
 
-::: {align="center"}
-**TRUTHLENS**\
-*Look closer. Think critically. Read intelligently.*
-:::
