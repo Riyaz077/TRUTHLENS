@@ -7,10 +7,7 @@
 A modern news credibility analysis platform powered by **Groq AI**,
 **Natural Language Processing**, and **Neo4j**.
 
-[Overview](#overview) · [Features](#platform-capabilities) ·
-[Architecture](#application-architecture) · [Installation](#quick-start)
-· [Configuration](#configuration) · [Usage](#using-truthlens)
-:::
+
 
 ------------------------------------------------------------------------
 
